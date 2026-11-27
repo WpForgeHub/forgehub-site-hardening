@@ -110,17 +110,17 @@ class WPFH_SH_Admin {
 			'wpfh-sh-admin',
 			'wpfhShAdmin',
 			array(
-				'ajaxUrl'      => admin_url( 'admin-ajax.php' ),
-				'nonce'        => wp_create_nonce( 'wpfh_sh_admin_nonce' ),
-				'isPro'        => wpfh_sh_is_pro(),
-				'defaultBots'  => WPFH_SH_Settings::get_default_bad_bots(),
-				'i18n'         => array(
-					'checking'      => __( 'Inspecting live headers...', 'forgehub-site-hardening' ),
-					'checkFailed'   => __( 'Could not inspect headers. Please try again.', 'forgehub-site-hardening' ),
-					'botsRestored'  => __( 'Default scanner signatures restored. Click Save Settings to apply.', 'forgehub-site-hardening' ),
-					'uaEmpty'       => __( 'Enter a User-Agent string above to test against your rules.', 'forgehub-site-hardening' ),
-					'uaBlocked'     => __( 'BLOCKED — Matches rule:', 'forgehub-site-hardening' ),
-					'uaAllowed'     => __( 'ALLOWED — Does not match any active bad-bot signature.', 'forgehub-site-hardening' ),
+				'ajaxUrl'     => admin_url( 'admin-ajax.php' ),
+				'nonce'       => wp_create_nonce( 'wpfh_sh_admin_nonce' ),
+				'isPro'       => wpfh_sh_is_pro(),
+				'defaultBots' => WPFH_SH_Settings::get_default_bad_bots(),
+				'i18n'        => array(
+					'checking'     => __( 'Inspecting live headers...', 'forgehub-site-hardening' ),
+					'checkFailed'  => __( 'Could not inspect headers. Please try again.', 'forgehub-site-hardening' ),
+					'botsRestored' => __( 'Default scanner signatures restored. Click Save Settings to apply.', 'forgehub-site-hardening' ),
+					'uaEmpty'      => __( 'Enter a User-Agent string above to test against your rules.', 'forgehub-site-hardening' ),
+					'uaBlocked'    => __( 'BLOCKED — Matches rule:', 'forgehub-site-hardening' ),
+					'uaAllowed'    => __( 'ALLOWED — Does not match any active bad-bot signature.', 'forgehub-site-hardening' ),
 				),
 			)
 		);

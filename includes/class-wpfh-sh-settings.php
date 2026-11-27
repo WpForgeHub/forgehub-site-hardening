@@ -235,8 +235,8 @@ class WPFH_SH_Settings {
 			return;
 		}
 
-		$stats          = self::get_stats();
-		$stats[ $key ]  = isset( $stats[ $key ] ) ? (int) $stats[ $key ] + 1 : 1;
+		$stats                 = self::get_stats();
+		$stats[ $key ]         = isset( $stats[ $key ] ) ? (int) $stats[ $key ] + 1 : 1;
 		$stats['last_blocked'] = gmdate( 'Y-m-d H:i:s' ) . ' UTC';
 		update_option( self::STATS_OPTION, $stats, false );
 	}
