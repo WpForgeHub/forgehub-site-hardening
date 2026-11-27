@@ -26,6 +26,14 @@ Lightweight, zero-bloat security hardening for WordPress: block XML-RPC brute-fo
 | Bad Bot User-Agent Blocker + Custom Rules + Live UA Tester | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Site Hardening & XML-RPC Blocker WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-site-hardening-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-site-hardening/releases).
@@ -36,3 +44,11 @@ Lightweight, zero-bloat security hardening for WordPress: block XML-RPC brute-fo
 
 - Product Page & Pro: https://wpforgehub.com/product/site-hardening/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/site-hardening/](https://wpforgehub.com/product/site-hardening/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
